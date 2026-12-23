@@ -292,7 +292,7 @@ const wedding=d.events.find(e=>e.ceremony)||d,unknown='To be announced'
 const day=x=>x?new Date(x+'T12:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):unknown
 const clockTime=x=>new Date('2027-02-22T'+x+':00').toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})
 const time=e=>e.start?clockTime(e.start)+(e.end?' – '+clockTime(e.end):' onwards'):''
-section('invite',ring()+pic(7,112)+bn('শ্রী শ্রী গণেশায় নমঃ')+'<h2>শুভ বিবাহ</h2>'+cap('The wedding of')+'<h1>Riya <em>weds</em> Chandan</h1>'+'<div class=portraits>'+pair(2)+garland()+'</div><div class=crest aria-label="R C">RC</div>'+bn('দুই পরিবারের আশীর্বাদে আমাদের নতুন পথচলা। এই আনন্দের দিনে আপনাদের পাশে চাই।')+'<q>As we take our first steps together, we hope to see you beside us.</q><a href="#date">Save the date ↓</a>')
+section('invite',ring()+pic(7,112)+bn('শ্রী শ্রী গণেশায় নমঃ')+'<h2>শুভ বিবাহ</h2>'+cap('The wedding of')+'<h1>Riya <em>weds</em> Chandan</h1>'+'<div class=portraits>'+pair(2)+'</div><div class=crest aria-label="R C">RC</div>'+bn('দুই পরিবারের আশীর্বাদে আমাদের নতুন পথচলা। এই আনন্দের দিনে আপনাদের পাশে চাই।')+'<q>As we take our first steps together, we hope to see you beside us.</q><a href="#date">Save the date ↓</a>')
 $('#invite').tabIndex=-1
 section('date',pic(22,112)+cap('Save the date')+'<h2>আমাদের শুভদিন</h2><div id=clock></div><p>'+esc(d.venue)+'</p><button class=primary onclick="calendar(d)">Add to Calendar</button><a href="#lagna">শুভ লগ্ন ↓</a>')
 function tick(){
